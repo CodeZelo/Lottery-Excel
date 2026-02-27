@@ -2,6 +2,8 @@
 
 A simple web application that allows you to upload an Excel file and randomly pick a winner from a list of names using **SheetJS** and vanilla JavaScript.
 
+[Demo](https://codezelo.github.io/Lottery-Excel/)
+
 ![تطبيق عملي قرعة عشوائية](/screenshots//تطبيق%20عملي%20قرعة%20عشوائية.png "تطبيق عملي قرعة عشوائية")
 
 [watch video tutorial](https://youtu.be/-s0_UHejREs)
