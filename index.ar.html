@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تطبيق قرعة من Excel</title>
+
+    <!-- SheetJS -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>🎉 قرعة عشوائية من Excel</h1>
+
+      <input type="file" id="fileInput" accept=".xlsx,.xls" />
+
+      <div class="stats">
+        عدد المشاركين: <span id="count">0</span> | الفائزين السابقين:
+        <span id="historyCount">0</span>
+      </div>
+
+      <div id="counter" class="counter">3</div>
+
+      <div id="winnerBox" class="winner-box">لم يتم اختيار فائز بعد</div>
+
+      <div class="buttons">
+        <button class="draw-btn" onclick="startDraw()">ابدأ القرعة</button>
+        <button class="reset-btn" onclick="redoDraw()">إعادة سحب</button>
+        <button class="clear-btn" onclick="resetAll()">إعادة تعيين</button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

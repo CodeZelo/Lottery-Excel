@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excel Lottery App</title>
+
+    <!-- SheetJS -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>🎉 Excel Random Lottery</h1>
+
+      <input type="file" id="fileInput" accept=".xlsx,.xls" />
+
+      <div class="stats">
+        Total Participants: <span id="count">0</span> | Previous Winners:
+        <span id="historyCount">0</span>
+      </div>
+
+      <div id="counter" class="counter">3</div>
+
+      <div id="winnerBox" class="winner-box">No winner selected yet</div>
+
+      <div class="buttons">
+        <button class="draw-btn" onclick="startDraw()">Start Draw</button>
+        <button class="reset-btn" onclick="redoDraw()">Redraw</button>
+        <button class="clear-btn" onclick="resetAll()">Reset All</button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

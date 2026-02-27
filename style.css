@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+input[type="file"] {
+  margin: 15px 0;
+  padding: 10px;
+  width: 100%;
+  background: #fff;
+  color: #000;
+  border-radius: 10px;
+  border: none;
+}
+
+.stats {
+  margin: 10px 0;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.counter {
+  font-size: 60px;
+  font-weight: 800;
+  margin: 20px 0;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: 0.3s ease;
+}
+
+.counter.active {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.winner-box {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.15);
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 600;
+  transition: 0.4s;
+}
+
+.winner-box.glow {
+  animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px #00f2ff;
+  }
+  to {
+    box-shadow: 0 0 30px #00f2ff;
+  }
+}
+
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.draw-btn {
+  background: #00f2ff;
+  color: #000;
+}
+.reset-btn {
+  background: #ff6b6b;
+  color: #fff;
+}
+.clear-btn {
+  background: #555;
+  color: #fff;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.confetti {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  background: red;
+  top: -10px;
+  animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  .counter {
+    font-size: 40px;
+  }
+  .winner-box {
+    font-size: 18px;
+  }
+}
